@@ -6,3 +6,17 @@ pip install tflite-runtime==2.14.0
 
 
 export PYTHONIOENCODING=UTF-8
+
+## Test TPU
+
+```
+wget https://dl.google.com/coral/canned_models/mobilenet_v2_1.0_224_inat_bird_quant_edgetpu.tflite -O model.tflite
+```
+```
+wget https://github.com/google-coral/test_data/raw/master/parrot.jpg -O parrot.jpg
+```
+```
+pip install --upgrade Pillow
+```
+
+
