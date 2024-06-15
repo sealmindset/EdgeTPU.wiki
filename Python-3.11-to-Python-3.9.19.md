@@ -1,7 +1,3 @@
-Lowering the Python version on a Raspberry Pi 5:
-
-python3 -V
-
 Step 1: Install the desired Python version
 
 1. Update your system:
