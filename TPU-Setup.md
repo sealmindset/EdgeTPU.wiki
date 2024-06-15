@@ -11,7 +11,6 @@ sudo vi /boot/firmware/config.txt
 Add the following lines after [all] the file:
 
 ```
-[all]
 # Enable the PCIe External connector.
 dtparam=pciex1
 kernel=kernel8.img
