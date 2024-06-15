@@ -82,4 +82,4 @@ pip3 install --upgrade pip
 
 ***
 
-_Continue to TPU setup_
+_Continue to [TPU setup](https://github.com/sealmindset/EdgeTPU/wiki/TPU-Setup)_
