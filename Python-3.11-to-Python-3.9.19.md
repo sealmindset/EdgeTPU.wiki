@@ -5,33 +5,41 @@ python3 -V
 Step 1: Install the desired Python version
 
 1. Update your system:
-   Open a terminal and update your package list:
 ```
 sudo apt update && sudo apt upgrade
 ```
+
 2. Install prerequisites:
-   Install the required packages for building Python from source:
 ```
 sudo apt install -y build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev curl
 ```
-3. Download the desired Python version source code:
+
+3. Download the desired Python version source code (i.e., between 3.7 to 3.9):
+
 ```
-wget x3.9.19/Python-3.9.19.tar.xz
+wget https://www.python.org/ftp/python/3.9.19/Python-3.9.19.tar.xz
 ```
 
 4. Extract the downloaded archive:
 ```
 tar -xvf Python-3.9.19.tar.xz
 ```
+
 5. Compile and install Python (this takes a long time!)
-   Navigate to the extracted directory and compile the source code:
 ```
 cd Python-3.9.19
+```
+```
 ./configure --enable-optimizations
+```
+```
 make -j $(nproc)
+```
+```
 sudo make altinstall
 ```
-   Note: `make altinstall` is used to prevent overwriting the default `python3` binary.
+
+Note: `make altinstall` is used to prevent overwriting the default `python3` binary.
 
 Step 2: Configure the system to use the new Python version
 
@@ -39,36 +47,37 @@ Step 2: Configure the system to use the new Python version
 ```
 ls /usr/local/bin/python*
 ```
-   You should see entries like `python3.9`.
+
+You should see entries like `python3.9`.
 
 2. Update the python3 symlink:
-   If you want the system to use Python 3.9 by default when you type `python3`, update the symlink:
+To use Python 3.9 by default when you type `python3`, update the symlink:
 ```
 sudo update-alternatives --install /usr/bin/python3 python3 /usr/local/bin/python3.9 1
 ```
+
 3. Select the default Python version:
-   Configure the update-alternatives system to use the new Python version:
+Configure the update-alternatives system to use the new Python version:
 ```
 sudo update-alternatives --config python3
 ```
-   You will see a list of installed Python versions. Enter the selection number corresponding to the Python 3.9 entry.
 
 Step 3: Verify the installation
 
 1. Check the Python version:
-   Verify that the correct Python version is being used:
+Verify that the correct Python version is being used:
 ```
 python3 -V
 ```
-2. Install pip for the new Python version:
-   If pip is not already installed for the new Python version, you can install it:
+
+2. Upgrade to the latest pip version:
 ```
 pip3 install --upgrade pip
 ```
 
 3. Verify pip installation:
 ```
-   /usr/local/bin/python3.9 -m pip --version
+/usr/local/bin/python3.9 -m pip --version
 ```
 
 Continue to TPU setup
