@@ -1,4 +1,4 @@
-Step 1: Install the desired Python version
+## Step 1: Install the desired Python version
 
 1. Update your system:
 ```
@@ -35,16 +35,20 @@ make -j $(nproc)
 sudo make altinstall
 ```
 
-Note: `make altinstall` is used to prevent overwriting the default `python3` binary.
+**Note:** `make altinstall` is used to prevent overwriting the default `python3` binary.
 
-Step 2: Configure the system to use the new Python version
+## Step 2: Configure the system to use the new Python version
 
 1. Check the installed Python versions:
 ```
-ls /usr/local/bin/python*
+ls -l /usr/local/bin/python*
 ```
 
-You should see entries like `python3.9`.
+Expected results:
+> ```
+> -rwxr-xr-x 1 root root 14374504 Jun 14 20:11 /usr/local/bin/python3.9
+> -rwxr-xr-x 1 root root     3055 Jun 14 20:12 /usr/local/bin/python3.9-config
+> ```
 
 2. Update the python3 symlink:
 To use Python 3.9 by default when you type `python3`, update the symlink:
@@ -58,7 +62,7 @@ Configure the update-alternatives system to use the new Python version:
 sudo update-alternatives --config python3
 ```
 
-Step 3: Verify the installation
+## Step 3: Verify the installation
 
 1. Check the Python version:
 Verify that the correct Python version is being used:
@@ -76,4 +80,6 @@ pip3 install --upgrade pip
 /usr/local/bin/python3.9 -m pip --version
 ```
 
-Continue to TPU setup
+***
+
+_Continue to TPU setup_
