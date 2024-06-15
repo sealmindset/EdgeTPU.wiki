@@ -78,6 +78,21 @@ sudo apt-get update
 
 sudo apt-get install libedgetpu1-std
 
+echo "deb https://packages.cloud.google.com/apt coral-edgetpu-stable main" | sudo tee /etc/apt/sources.list.d/coral-edgetpu.list
+
+sudo apt-get update
+
+sudo apt-get install libedgetpu1-max
+```
+Verify
+```
+ls /usr/lib/aarch64-linux-gnu/libedgetpu.so.1
+
+export LD_LIBRARY_PATH=/usr/lib/aarch64-linux-gnu:$LD_LIBRARY_PATH
+
+source ~/.bashrc
+
+
 git clone https://github.com/sealmindset/EdgeTPU.git
 
 cd EdgeTPU
