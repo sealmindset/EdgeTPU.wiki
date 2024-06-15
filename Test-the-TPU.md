@@ -17,7 +17,4 @@ Expected results:
 ## Load Test the TPUs
 Verify the TPU's performance and stability underload when performing AI/ML tasks.
 
-Preq: Python 3.9
-```
-python3 tst_tpu.py
-```
+Preq: [Python 3.9](https://github.com/sealmindset/EdgeTPU/wiki/Python-3.11-to-Python-3.9.19)
