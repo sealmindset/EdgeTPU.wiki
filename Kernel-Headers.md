@@ -21,7 +21,7 @@ sudo rpi-update
 sudo reboot
 ```
 
-Step 2: Install rpi-source to Fetch Kernel Headers
+## Step 2: Install rpi-source to Fetch Kernel Headers
 1. Install dependencies
 ```
 sudo apt install git bc bison flex libssl-dev make libncurses5-dev
@@ -46,3 +46,6 @@ rpi-source --tag-update
 ```
 rpi-source --default-config
 ```
+
+***
+_Continue to Downgrading [Python 3.11](https://github.com/sealmindset/EdgeTPU/wiki/Python-3.11-to-Python-3.9.19) to 3.9_
