@@ -92,6 +92,7 @@ export LD_LIBRARY_PATH=/usr/lib/aarch64-linux-gnu:$LD_LIBRARY_PATH
 
 source ~/.bashrc
 
+python3 -m pip install --upgrade --extra-index-url https://google-coral.github.io/py-repo/ pycoral
 
 git clone https://github.com/sealmindset/EdgeTPU.git
 
