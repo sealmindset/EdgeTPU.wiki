@@ -2,24 +2,21 @@
 sudo apt install screen
 ```
 
-1. Enter into a session
+1. Start a new screen session:
 ```
 screen -S <name of session>
 ```
 
-Run something that you want to keep running after exiting SSH
-
-2. Exit SSH session
-
-
-3. Resume session
-
-List sessions
+2. Run your script inside the screen session:
 ```
-screen -ls
+sudo python install_deps.py
 ```
 
-Resume the session from list
+3. Detach from the screen session by pressing `Ctrl+a` followed by `d`.
+
+4. Log out of SSH session
+
+5. To reattach to the screen session later, use:
 ```
 screen -r <name of session>
 ```
